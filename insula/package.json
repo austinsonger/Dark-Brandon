@@ -14,7 +14,7 @@
     "@react-three/fiber": "^8.9.2",
     "axios": "^1.2.2",
     "microsoft-cognitiveservices-speech-sdk": "^1.25.1",
-    "next": "13.0.2",
+    "next": "16.1.5",
     "react": "18.2.0",
     "react-dom": "18.2.0",
     "socket.io-client": "^4.6.1",
